@@ -1,0 +1,158 @@
+{
+ "app": "iSense Curator",
+ "format": 1,
+ "unit": "White 6",
+ "bed": "120A",
+ "savedAt": "2026-12-01T14:56:48.121Z",
+ "savedBy": "004521",
+ "history": [
+  {
+   "what": "intake",
+   "badge": "004521",
+   "at": "2026-12-01T14:51:54.927Z"
+  },
+  {
+   "what": "saved",
+   "badge": "004521",
+   "at": "2026-12-01T14:56:48.121Z"
+  }
+ ],
+ "state": {
+  "v": 2,
+  "step": "review",
+  "reached": 13,
+  "started": 1796136714927,
+  "ended": 1796137006927,
+  "bed": "120A",
+  "setup": {
+   "checks": {
+    "age": 1,
+    "adm": 1,
+    "src": 1,
+    "sed": 1
+   },
+   "participate": "Patient answers",
+   "who": "Patient",
+   "interp": "Not needed"
+  },
+  "opening": "Yes, let’s begin",
+  "a": {
+   "q1": {
+    "say": "First name"
+   },
+   "q2": {
+    "seg": {
+     "Glasses": "Works",
+     "Hearing aids": "Not here",
+     "Dentures": "Don’t use"
+    },
+    "need": [
+     "Ask family to bring",
+     "Sound amplifier"
+    ],
+    "food": [
+     "Easy to chew"
+    ]
+   },
+   "q3": {
+    "topics": [
+     "Work they did",
+     "Something they make or fix"
+    ]
+   },
+   "q4": {
+    "night": [
+     "Door closed",
+     "Light dimmed"
+    ]
+   },
+   "q5": {
+    "hold": [
+     "Blanket"
+    ],
+    "hands": [
+     "Folding"
+    ],
+    "pet": [
+     "Dog"
+    ],
+    "referral": "added"
+   },
+   "q6": {
+    "what": [
+     "Music"
+    ],
+    "era": [
+     "1940s–50s"
+    ],
+    "lang": [
+     "English"
+    ],
+    "plays": [
+     "Radio"
+    ]
+   },
+   "q7": {
+    "home": [
+     "Coffee",
+     "The sea"
+    ],
+    "avoid": [
+     "A smell that upsets them"
+    ]
+   },
+   "q8": {
+    "drink": [
+     "Tea"
+    ],
+    "food": [
+     "Ice cream"
+    ]
+   },
+   "q9": {
+    "named": [
+     "Family member",
+     "Water or the sea"
+    ]
+   },
+   "q10": {
+    "morning": [
+     "Coffee",
+     "The news"
+    ],
+    "night": [
+     "Radio"
+    ],
+    "sleep": [
+     "Early riser",
+     "Don’t wake me if possible"
+    ],
+    "lineEdited": {
+     "q10.night": 1
+    }
+   },
+   "close": {
+    "who": "Patient"
+   }
+  },
+  "kit": [],
+  "tea": [],
+  "text": {
+   "q1.name": "Sam",
+   "q3.person": "Ran a hardware store for 31 years. Can fix anything. Calls everyone “chief.”",
+   "q7.smell": "bleach",
+   "q9.note": "My daughter and my family",
+   "q10.morning": "Coffee and the news",
+   "q10.night": "The radio, then lights out",
+   "close.change": "Keep the rest-at-night question short.",
+   "imp.note": "Hard of hearing. Face him and speak slowly"
+  },
+  "kept": {},
+  "skipped": {},
+  "important": {
+   "q2:food:Easy to chew": true,
+   "q4:door": true
+  },
+  "packed": {}
+ }
+}
